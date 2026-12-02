@@ -122,20 +122,6 @@ The project employs the VGG19 architecture with modifications:
 
 ---
 
-## Implementation
-### Installation
-1. Clone this repository:
-   ```bash
-   git clone https://github.com/thatritikpatel/Pneumonia-Detection-Using-Deep-Learning.git
-   ```
-2. Navigate to the project directory:
-   ```bash
-   cd pneumonia-detection
-   ```
-3. Install the required libraries:
-   ```bash
-   pip install -r requirements.txt
-   ```
 
 ### Dataset Setup
 1. Download the dataset from [Kaggle](https://www.kaggle.com/datasets/paultimothymooney/chest-xray-pneumonia).
